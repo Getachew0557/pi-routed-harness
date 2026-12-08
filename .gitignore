@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & secrets (never commit API keys)
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / local tooling
+__pycache__/
+*.pyc
+.venv/
+
+# Note: Do NOT ignore runs/ or traces/ — they are required deliverables for Final submission.
